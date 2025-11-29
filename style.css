@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.intro {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+.portrait {
+    width: 200px;
+    border-radius: 10px;
+}
+section {
+    padding: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+table, th, td {
+    border: 1px solid #333;
+}
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+form input, textarea {
+    width: 100%;
+    margin-bottom: 10px;
+}
